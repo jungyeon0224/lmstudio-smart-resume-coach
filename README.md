@@ -20,6 +20,7 @@ Smart Resume Coach는 **로컬 LLM 실행 도구인 LM Studio**와
 ---
 
 프로그램을 통해 얻을 수 있는 점
+
 🔹 ① AI 코딩 도구 활용 경험
 
 LM Studio를 활용하여 로컬 LLM을 실제 서비스 형태로 연동
